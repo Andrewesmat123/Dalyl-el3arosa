@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دليل العروسة الذكي</title>
+<style>
+:root{--bg:#fbeef0;--card:#fff;--ink:#3b1a28;--mute:#8a6674;--plum:#8e2a4f;--rose:#e9a9ba;--soft:#f6d9e0;--line:#efcdd6;--ok:#2f8f5b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f1218;--card:#2a1822;--ink:#fbe9ef;--mute:#c79aab;--plum:#f08fb0;--rose:#8e4a62;--soft:#3a2230;--line:#4a2c3b;--ok:#6fd3a0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1f1218;--card:#2a1822;--ink:#fbe9ef;--mute:#c79aab;--plum:#f08fb0;--rose:#8e4a62;--soft:#3a2230;--line:#4a2c3b;--ok:#6fd3a0;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Tahoma,sans-serif;line-height:1.6}
+.wrap{max-width:580px;margin:0 auto;padding:0 14px 70px}
+header{padding:22px 4px 6px;text-align:center}
+.badge{display:inline-block;background:var(--soft);color:var(--plum);font-size:13px;font-weight:700;padding:4px 14px;border-radius:99px}
+h1{font-size:26px;margin:8px 0 4px;color:var(--plum);line-height:1.3}
+header p{margin:0;color:var(--mute);font-size:14px}
+.crew{display:flex;justify-content:space-between;gap:4px;margin:12px 0 4px}
+.crew button{border:0;background:none;padding:0;cursor:pointer;flex:1;text-align:center;font-family:inherit;color:var(--mute);font-size:11px}
+.crew svg{width:100%;max-width:62px;height:auto;display:block;margin:0 auto}
+.crew .jp svg{animation:jp .6s}
+@keyframes jp{30%{transform:translateY(-14px) rotate(-6deg)}60%{transform:translateY(0) rotate(5deg)}}
+.say{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 16px);background:var(--plum);color:#fff;padding:10px 16px;border-radius:16px;font-size:14px;font-weight:700;max-width:90%;text-align:center;z-index:30;opacity:0;pointer-events:none;transition:opacity .25s}
+.say.on{opacity:1}
+.bub{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 12px;font-size:14px;font-weight:700;color:var(--plum);text-align:center;margin:6px 0 10px}
+.me{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.me input,.g input,.hd input{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px;font-size:14px;font-family:inherit}
+.how{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:10px 0}
+.how div{padding:0 16px 14px;font-size:14px}.how b{color:var(--plum)}.how p{margin:6px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.chips a{flex:none;background:var(--soft);color:var(--plum);font-size:12px;font-weight:700;padding:5px 11px;border-radius:99px;text-decoration:none}
+.chips a.d{background:var(--plum);color:#fff}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--plum);color:#fff;border-radius:16px;padding:9px 14px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 6px 18px rgba(142,42,79,.25)}
+.bar b{font-size:18px}.bar small{display:block;opacity:.85;font-size:12px}
+.prog{height:6px;background:rgba(255,255,255,.3);border-radius:9px;margin-top:5px;overflow:hidden}.prog i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+details.sec{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:10px 0;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .n{background:var(--soft);color:var(--plum);border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+summary span{font-size:13px;color:var(--mute);font-weight:400;margin-inline-start:auto}
+.item{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;padding:10px 16px;border-top:1px solid var(--line)}
+.item input[type=checkbox]{width:22px;height:22px;accent-color:var(--plum)}
+.nm{font-size:15px}.nm em{color:var(--plum);font-style:normal;margin-inline-start:4px}.nm.done{color:var(--mute);text-decoration:line-through}
+.ctl{display:flex;align-items:center;gap:6px}
+.q{display:flex;align-items:center;background:var(--soft);border-radius:99px}
+.q button{width:30px;height:30px;border:0;background:none;color:var(--plum);font-size:18px;font-weight:700;cursor:pointer}
+.q span{min-width:16px;text-align:center;font-weight:700}
+.p{width:68px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:6px;font-size:14px;text-align:center;font-family:inherit}
+.nt{display:block;width:calc(100% - 32px);margin:8px 16px 14px;min-height:54px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:9px;font-family:inherit;font-size:14px}
+.g{padding:8px 12px 14px;border-top:1px solid var(--line)}
+.gr{display:grid;gap:6px;margin:6px 0;align-items:center}
+.gr .lb{font-size:13px;color:var(--ink)}
+.gr input[type=text],.gr input[type=number]{width:100%;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:7px;font-size:13px;font-family:inherit}
+.gr input[type=checkbox]{width:22px;height:22px;accent-color:var(--plum);justify-self:center}
+.gh{font-size:11px;color:var(--mute);text-align:center}
+.tot{font-weight:700;color:var(--plum);font-size:14px;padding-top:6px}
+.lock,.gate{background:var(--card);border:1px dashed var(--rose);border-radius:18px;padding:18px;margin:14px 0;text-align:center}
+.lock h3,.gate h2{margin:0 0 6px;color:var(--plum)}.lock p,.gate p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit;margin:8px 0}
+.b1{background:var(--ok);color:#fff}.b2{background:var(--plum);color:#fff}.b3{background:var(--soft);color:var(--plum)}
+.btn:focus-visible,summary:focus-visible,.q button:focus-visible,.crew button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.gate input{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px;font-size:18px;text-align:center;letter-spacing:3px;margin-bottom:8px;font-family:inherit}
+.err{color:#c0392b;font-size:14px;margin:6px 0;min-height:20px}
+.note{color:var(--mute);font-size:12px;text-align:center}
+.st{position:fixed;font-size:22px;pointer-events:none;z-index:40;animation:fl 1s ease-out forwards}
+@keyframes fl{to{transform:translateY(-70px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.st{display:none}.crew .jp svg{animation:none}}
+#pdfroot{position:fixed;left:-9999px;top:0;width:640px}
+.pp{width:640px;background:#fff;color:#3b1a28;padding:26px;font-family:Arial,Tahoma,sans-serif;direction:rtl;border:6px double #e9a9ba}
+.pp h2{color:#8e2a4f;margin:0 0 4px;font-size:24px}.pp small{color:#8a6674}
+.pp .c2{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;margin-top:10px}
+.pp .r{font-size:13px;padding:3px 0;border-bottom:1px dotted #efcdd6}
+.pp .r b{color:#8e2a4f}
+.pp .tb{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}.pp .tb td,.pp .tb th{border:1px solid #efcdd6;padding:5px;text-align:center}
+.pp .tb th{background:#f6d9e0;color:#8e2a4f}
+</style>
+</head>
+<body>
+<div class="wrap" id="root">
+<div id="gateBox" hidden class="gate">
+<h2>🎀 دليل العروسة الذكي</h2>
+<p>اكتبي كود الدخول اللي وصلك بعد الدفع.</p>
+<input id="codeIn" dir="ltr" maxlength="8" placeholder="ABC123" autocomplete="off">
+<div class="err" id="err"></div>
+<button class="btn b2" id="go">دخول</button>
+<a class="btn b3" href="#demo">جربي النسخة التجريبية الأول</a>
+</div>
+<div id="appBox" hidden>
+<header>
+<span class="badge" id="bd"></span>
+<h1>دليل العروسة الذكي</h1>
+<p>جهازك كله في كتاب واحد.. خطوة بخطوة، بضحكة حلوة وراحة بال.</p>
+</header>
+<div class="crew" id="crew"></div>
+<div class="bub" id="bub"></div>
+<div class="me hd"><input id="nm" placeholder="اسم العروسة القمر" aria-label="اسم العروسة"><input id="dt" placeholder="تاريخ الفرح إن شاء الله" aria-label="تاريخ الفرح"></div>
+<details class="how"><summary>إزاي أستخدم الدليل؟ (٣ دقايق)</summary><div>
+<p><b>★ أساسي:</b> ابدئي بيه.. هتستخدميه كل يوم. بدون نجمة: حلو ومهم لو الميزانية تسمح.</p>
+<p><b>✓ علّمي</b> لما تشتري، واكتبي <b>العدد</b> والسعر ويتحسب لك الإجمالي لوحده.</p>
+<p><b>١.</b> ابدئي بالنجوم في كل قسم. <b>٢.</b> اكتبي المقاسات قبل ما تنزلي (ورقتها في الآخر). <b>٣.</b> قارني ٣ أسعار قبل أي حاجة كبيرة.</p>
+<p>قبل ما تدفعي اسألي نفسك: عندي حاجة شبهها؟ هستخدمها فعلاً في أول ٣ شهور؟ عندي مكان ليها؟ سعرها يستاهل؟</p>
+<p><b>كل اللي بتكتبيه بيتحفظ على موبايلك</b>، تقفلي وتفتحي وتلاقيه زي ما هو. وفي الآخر تحمّلي نسختك PDF.</p></div></details>
+<div class="chips" id="chips"></div>
+<div class="bar" role="status" aria-live="polite">
+<div style="flex:1"><small>جهّزتي <span id="cnt">0</span> من <span id="tot">0</span> قطعة</small><div class="prog"><i id="pg"></i></div></div>
+<div style="text-align:left"><small>إجمالي المشتريات</small><b><span id="sum">0</span> ج</b></div>
+</div>
+<main id="app"></main>
+<section class="lock" id="lock" hidden>
+<h3>دي ٣ أقسام من ٢٠ قسم</h3>
+<p>النسخة الكاملة فيها كل الأقسام، والميزانية، وخريطة الطريق، والمقاسات، وحقيبة اليوم الأول، وتحميل نسختك PDF.</p>
+<a class="btn b2" id="order" target="_blank" rel="noopener">اطلبي النسخة الكاملة على الواتس</a>
+</section>
+<section class="gate" id="fin" style="border-style:solid">
+<h2>خلّصتي؟ خدي نسختك</h2>
+<p>بتتحمل على موبايلك PDF فيه كل اللي علّمتي عليه وكتبتيه.</p>
+<button class="btn b1" id="pdf">حمّلي نسختي PDF</button>
+<div class="err" id="pe"></div>
+<button class="btn b3" id="reset">مسح وبداية من جديد</button>
+<div style="margin:18px 0 6px;padding:18px;border-radius:16px;background:var(--soft)"><h2 style="margin:0 0 8px">❀ ألف مبروك يا أحلى عروسة ❀</h2><p style="color:var(--ink);font-size:15px;margin:0 0 8px">ربنا يجعل بيتك مليان حب وهنا وراحة بال.<br>وصلتي لآخر صفحة.. يعني قطعتي مشوار كبير بذكاء.</p><p style="color:var(--ink);font-size:15px;margin:0 0 8px">خدي نفس عميق، وافتكري: البيت بيتبني بالحب مش بعدد المصافي 😄</p><p style="color:var(--plum);font-size:14px;font-weight:700;margin:0">✦ لو الدليل ساعدك، رشّحيه لصاحبتك اللي لسه هتتجوز ✦</p></div>
+<p class="note">© النسخة دي لاستخدام مشتريها فقط، ويمنع إعادة بيعها أو مشاركتها.</p>
+</section>
+</div>
+</div>
+<div class="say" id="say" role="status"></div>
+<div id="pdfroot"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+var WA="201044352263";
+var RAW=[
+"علب وتنظيم وغسيل#حافظات طعام~أطباق بلاستيك للمطبخ~مصافي بلاستيك*~طبق غسيل الأرز~بولات استانلس للعجن والتتبيل~أطباق خشب~سرافيس بلاستيك~أطباق بلاستيك صغيرة للأطفال~علب تخزين للثلاجة*~علب تخزين للبقوليات*~علبة تخزين المسحوق~برطمانات تخزين~منظمات ثلاجة~منظمات منظفات~منظمات ضرف المطبخ~منظمات أدراج المطبخ~باسكت قمامة للمطبخ~باسكت قمامة على السلم~مجموعة باسكت زبالة للغرف~طقم للحمام (باسكت وصابونة وحامل فرش وديسبنسر وفرشة تواليت)*~صفاية أطباق*~صفاية معالق*~أطباق غسيل ٣ أحجام*~سبت غسيل غير نظيف*~سبت غسيل للنشر~سبت مشابك~بستلة تخزين مياه~سبت بلكونة~أحبال غسيل*~مشمع للغسيل~زجاجات للمياه",
+"أدوات صغيرة وستائر وأغطية#تربو*~منظم للبيض~صينية كبيرة للعشاء*~طقم ٣ صواني بلاستيك/ميلامين~صينية كبيرة للفطار~لوح تقطيع خشب للدواجن*~لوح تقطيع بلاستيك للخضار والفاكهة*~قوالب كاب كيك سيليكون~قالب إير فراير سيليكون~ورق إير فراير زبدة~سكرية~منخل للدقيق~عياشة~بخاخات~مشابك~علبة خياطة~ديسبنسر صابون للمطبخ*~ترابيزة مكواة*~منشر خارجي*~منشر داخلي للحمام*~سلم~ستارة بلكونة~ستارة مطبخ*~ستارة بانيو*~ستارة شباك للحمام~غطاء أنبوبة~غطاء ثلاجة~غطاء غسالة~غطاء مايكرويف~قاعدة برجول (بوتاجاز، غسالة، ثلاجة)~علّيقات مطبخ~مريلة مطبخ~مفارش ثلاجة~كوسترات حراري",
+"الحلل والصواني#طقم حلل تيفال أو تيتانيوم*~طقم حلل جرانيت*~طقم حلل استانلس*~طقم طاسات ٣ قطع*~طاسة عميقة (ووك)~طاسة كريب~براد*~طقم كنك~لبانة~طقم كزرولت~طقم ٣ صواني مدورة*~طقم ٣ صواني مربعة ومستطيلة*~طقم صواني بيتزا~طقم صواني بايركس~حلة بايركس بالغطاء*~صينية كاب كيك~مجموعة قوالب كيك",
+"رفايع المطبخ#طقم توزيع سيليكون~طقم توزيع استانلس*~طقم توزيع خشب~طقم سكاكين استاند*~طقم مقصات*~طقم توابل~سكاكين فرداني~مقصات فرداني~معالق فرداني*~شوك فرداني*~سكاكين للأكل*~هراسة ثوم*~هراسة بطاطس~عصارة ليمون*~عصارة برتقال~مخرطة ملوخية~مبشرة*~مقشرة بطاطس*~مقوار كوسة~مقوار باذنجان~مقوار تفاح~مدق البفتيك~نشابة*~مانعة فوران اللبن~صفاية حوض*~مصفاة شاي وأعشاب*~أسياخ شيش طاووق~قطاعة بيتزا / تفاح / بيض / بطاطس",
+"الزجاج#مجات شاي صغيرة~مجات شاي وسط*~مجات زجاج كبيرة~فنجان شاي بالطبق*~فنجان قهوة بالطبق*~استكانة قهوة~كوبايات قهوة بدون طبق~كوبايات مياه كبيرة*~كوبايات عصير*~كاسات آيس كريم~كاسات جيلي~بولات أرز بلبن~بولات شوربة*~بولات صوصات~بولات سلطة*~طقم بولات زجاج للعجن والخفق*~أزايز مياه زجاج~شفاشق عصير زجاج~طقم أطباق للفناجين~زجاجة للزيت وزجاجة للخل~طقم مجات شاي ملون~طقم كوبايات مياه ملون*~طقم كوبايات عصير ملون*",
+"البورسلين#أطباق بورسلين ملونة*~بولات بورسلين للشوربة*~طقم كاسات آيس كريم بورسلين~طقم شاي بورسلين بالطبق*~طقم قهوة بورسلين بالطبق*~طقم مجات على حامل~مجات فرداني ألوان~مجات كابلز~طواجن بورسلين للفرن*~سرافيس للتقديم*~جريل تقديم~طاسة تقديم~ملاحات~طقم شاي وسكر وقهوة",
+"النيش والتقديم والديكور#طقم صيني~طقم عشاء بورسلين*~طقم أركوبال~طقم ميلامين~طقم أركوبايركس~طقم شاي وجاتوه*~أطقم كاسات للنيش*~طقم شربات~طقم قهوة كريستال~طقم خشاف~طقم كوبايات ١٢ قطعة~أطقم كاسات استخدام مطبخ~طقم صواني تقديم استانلس*~طقم صواني تقديم خشب~شنطة معالق للتقديم~شيالة كحك~بونبونيرة~فازات~طبق فاكهة*~طفايات~براويز~تابلوهات~ساعة~آيات قرآنية~أباجورات للغرف~قطع كريستال للنيش~طقم شمعدان~ورد صناعي~زرع صناعي~علب مناديل*~مبخرة~فواحة",
+"المفروشات#ملايات سرير سادة*~ملايات سرير منقوشة*~بطانية مفرد ومجوز*~لحاف فايبر وفايبر ستان*~دفاية وكوفرتة*~مفرش الفرح ومفرش قطيفة*~ملايات غرفة الأطفال سادة~ملايات غرفة الأطفال منقوشة~بطاطين غرفة الأطفال~لحاف غرفة الأطفال~دفاية وكوفرتة للأطفال~فوط قطيفة*~فوط قطن*~٢ بشكير*~برنص حمام (طقم كابلز)*~فوط شخصية وفوط مطبخ*~مفرش سفرة*~مفارش ترابيزات~مفارش نيش~مفرش تسريحة نوم وأطفال~مفارش دولاب~مفارش تقديم الصواني~مفارش مطبخ وثلاجة",
+"أدوات النظافة والفرش#مقشة ناعمة وخشنة*~مساحة كبيرة وصغيرة*~فرشة شيش~زعافة*~رياشة~فوط تنظيف خشب وزجاج*~فرشاة تواليت*~فرشاة أنتريه سيليكون~فرشاة أرابيسك~فرشاة بوتاجاز*~فرشاة سجاد~فرشاة سيراميك~فرشاة حوائط~فرشاة أطباق*~فرشاة جزم~فرشاة ملابس~مفارش أدراج المطبخ والدواليب~لمامة*~جردل بالشرشوبة*~موب مستطيلة*~أكياس للقمامة*~سلك مواعين*~ليفة مواعين*~سدادات بانيو وأحواض~ليف للاستحمام*~مقشة بجاروف بيد*~مقشة بجاروف صغيرة*~سالكة بلاعات*",
+"الأجهزة الكهربائية#ثلاجة*~بوتاجاز*~غسالة*~سخان (غاز أو كهرباء)*~شاشة*~مكنسة*~مروحة*~كيتشن ماشين*~خلاط*~كبة*~مكواة*~كاتل*~قلاية هوائية (إير فراير)*~عصارة برتقال*~مايكرويف*~عجان~شواية كهرباء~ماكينة وافل~ماكينة توست~جريل / ساندوتش ميكر~ديب فريزر~غسالة أطباق~غسالة أطفال~هاند بليندر~مبرد مياه~مضرب نسكافيه",
+"العناية الشخصية والتجميل#كريم إيد وقدمين*~مرطب للوجه*~مقشر للوجه~غسول للوجه*~تونر للوجه~سيرم للوجه~مزيل ميك أب*~مرطب شفاه*~بادي لوشن للجسم*~بادي سبلاش~بادي ميست~مخمرية~مزيل عرق*~شاور جل*~غسول للمناطق الحساسة~مخمرية للمناطق الحساسة~مورد للجسم~مسك الطهارة~مطهر فم~برفان*~زيت للشعر~كريم للشعر~شامبو*~بلسم*~حمام كريم للشعر~كحل*~مسكرة*~بلاشر~آيلاينر~كريم أساس*~مصحح حواجب~بودرة تثبيت~أقلام روج للتحديد~ألوان روج حسب الاستخدام~باليت آيشادو درجات سادة~باليت آيشادو لامع",
+"إكسسوارات الشعر وأدوات التصفيف#توك ستان للشعر*~توك استيك صغيرة~بنس للشعر*~توك مشبك كبيرة~توك مشبك صغيرة~كلبسات أشكال~توك طوق~بندانات للشعر~دبابيس*~شبشب فرو~شبشب للبيت*~لكلوك شتوي~فرش تينت~بيبي ليس~استشوار*~مشط خشب*~مشط بلاستيك*~مشط سنون ضيقة*~فرشاة شعر*~مناديل إزالة الميك أب",
+"اللانجيري وملابس النوم#٢ قميص بالروب ستان طويل~٢ قميص بالروب ستان قصير~بيجامة ستان بنطلون*~بيجامة ستان شورت~قميص نوم طويل*~قميص نوم قصير*~أندر خروج*~أندر بيت*~برا خروج*~برا بيت*~طقم (أندر + برا)*~بدلة رقص قطعتين~بدلة رقص قصيرة~بدلة رقص طويلة",
+"ملابس الخروج (صيفي)#أندر شيرت كات (أبيض - أسود - بيج)*~أندر شيرت كم (أبيض - أسود - بيج)*~بنطلون كارينا (أبيض - أسود)*~بنطلون جينز درجات*~بنطلون جينز أسود~بنطلون كلاسيك (أسود - بيج)*~٢ فستان قطن طويل (أسود + أبيض)*~٢ شيميز (أبيض + أسود)*~جيب*~بلوزات خروج~فساتين خروج~جاكيت جينز",
+"ملابس الخروج (شتوي) والطرح#هايكول صوف (أسود - أبيض - بيج)*~فستان شتوي سادة (أسود - أبيض)*~بالطو شتوي*~فساتين شتوي~بلوزات شتوي*~جاكيت جينز شتوي~عبايات خروج~طرح سادة أساسية (أسود - أبيض - بيج)*~طرح سادة حسب كل طقم~طرح منقوشة~بندانات للحجاب*",
+"الأحذية والشنط#جزمة بيضاء*~جزمة سوداء*~جزمة بيج*~جزمة ألوان حسب كل طقم~كوتشي أبيض*~كوتشي أسود~كوتشي إسبورت ملون~شبشب خروج*~صندل*~جزمة سيلفر~جزمة جولد~جزمة سواريه~جزمة بيضاء إضافية / فلات*~شنطة خروج*~شنط أساسية (أبيض - أسود - بيج)*~شنط ألوان حسب كل طقم~محفظة*~شرابات خروج*~شرابات فيليه~شراب أسود*~شراب كريستال",
+"ملابس البيت (صيفي وشتوي)#ترنج صيفي*~بيجامة بنطلون*~بيجامة شورت~كاش*~طقم صيفي~جلابية قطن*~فساتين قصيرة~عباية استقبال صيفي*~بنطلون سويت صيفي~ترنج شتوي*~بيجامة شتوي*~جلابية شتوي*~دفاية شتوي~كاش شتوي*~عباية استقبال شتوي*~بنطلون سويت شتوي~روب شتوي*",
+"المنظفات الكيميائية#ديتول*~فنيك*~معطر أرضيات~منظف أرضيات*~كلوركس أبيض*~كلوركس ألوان~فانيش*~معطر غسيل~مسحوق غسيل*~صابون سائل للمواعين*~صابون سائل لليدين*~معطر جو*~ملمع زجاج*~ملمع الخشب~بخور~مكعبات تواليت~منظف دهون البوتاجاز*~منظف للثلاجة",
+"الخزين: سلع أساسية وحلويات#الأرز*~مكرونة*~شعرية*~لسان عصفور~سمن*~زيت*~زيت ذرة*~زيت عباد*~ملح*~سكر*~دقيق*~شوفان~فشار~نشا~عسل أبيض~عسل أسود~طحينة~تونة*~مخلل~صلصة*~لبن~لبن بودرة~شيكولاتة للتقديم~كحك~بسكوت~بيتي فور~غريبة~بونبوني",
+"التوابل والمشروبات والصوصات والبقوليات#شاي فتلة*~شاي خرز*~نسكافيه*~قهوة*~قهوة بندق*~كاكاو~سحلب~ينسون*~حلبة~موغات~كراوية~كركديه~عصائر بودرة~بهارات وملح وفلفل أسود*~كمون وشطة وكسبرة*~مرقة دجاج ولحمة*~بابريكا وكاري وكركم*~بهارات هندي وبهارات فراخ~بهارات لحمة و٧ بهارات~ثوم وبصل بودر~بهارات حواوشي~ليمون مجفف~قرفة عيدان وبودر~حبهان وورق لورا~بهارات أرز بسمتي~خلطة شواء~كاتشب ومايونيز ومستردة*~صويا صوص ودبس رمان~خلطة بشاميل وصوص جبنة~بقسماط وفيجيتار~لوبيا وفاصوليا*~عدس أصفر وبني*~حمص الشام وحمص طهي~فول وفريك وخلطة محشي*~جوز هند وفانيليا*~بيكنج باودر وكريم كراميل وجيلي*~بسبوسة وخميرة~مربى~جبن بأنواعها~خضروات~لحوم ودواجن",
+"الحاجات اللي العرايس بتنساها#ميزان مطبخ~أكواب ومعالق قياس~فتاحة علب وزجاجات~قفازات مطبخ~فوط ميكروفايبر~والعة مطبخ~حامل ورق مطبخ~مشبك أكياس وبرطمانات~شريط لاصق للتسمية~سكينة بيتزا ومقص مطبخ~شماعات هدوم (كتير!)~مشترك كهرباء وسلك تطويل~لمبات احتياطي~كشاف أو لمبة طوارئ~شاحن متنقل (باور بنك)~شنطة إسعافات أولية~ميزان حرارة~صندوق عدة صغير (شاكوش ومفك)~مقص ولاصق وأدوات مكتب~ميزان حمام",
+"حقيبة اليوم الأول#غاز شغال (أنبوبة أو توصيلة)*~حلة وطاسة وبراد*~أطباق وكوبايات ومعالق لـ٤ على الأقل*~لوح تقطيع وسكينة*~شاي وسكر ونسكافيه*~أرز ومكرونة وزيت وملح*~صابون مواعين وسلك وليفة*~أكياس قمامة*~مناديل وورق مطبخ*~مية للشرب*~ملايات ومخدات وغطا للسرير*~فوط وبشكير*~ورق تواليت وصابون ومناديل*~ستارة غرفة النوم للخصوصية*~ستارة حمام*~مقشة ومساحة وجردل*~شاحن وسلك تطويل*~لمبات تشتغل في كل الأوضة*~شنطة الأوراق المهمة*~شنطة هدومك لأسبوع*"
+];
+var LISTS=RAW.map(function(r,i){var p=r.split("#");return{id:"l"+i,t:p[0],ty:"l",i:p[1].split("~").map(function(x){var s=x.slice(-1)=="*";return[s?x.slice(0,-1):x,s?1:0]})}});
+var SH={
+road:{id:"road",ty:"s",t:"خريطة الطريق: من أول التجهيز لحد الفرح",labels:["قبل الفرح بـ٦ شهور: حددي الميزانية والاحتياجات، قيسي المساحات، وقارني الأسعار","٤ – ٥ شهور: الحاجات اللي بتاخد وقت (الأثاث والأجهزة والتفصيل)","٣ شهور: راجعي الأساسيات ★ وكمّلي النواقص وتابعي التسليم","شهرين: رتّبي التخزين وراجعي الكميات وحددي اللي ناقص فعلاً","شهر: أكدي التسليمات، جربي الأجهزة، وجهزي الأوراق والشنط","آخر أسبوع: مراجعة خفيفة.. سيبي الكماليات وركزي على راحتك"],cols:["✓ خلصت"]},
+week:{id:"week",ty:"s",t:"أهم ٣ حاجات لازم أخلصها الأسبوع ده",rows:3,cols:["الحاجة"]},
+bud:{id:"bud",ty:"s",t:"ميزانيتك.. تحت عينك",top:["إجمالي الميزانية المتاحة (جنيه)","احتياطي للطوارئ (جنيه)"],labels:["المطبخ (علب، حلل، رفايع، زجاج، بورسلين)","النيش والتقديم والديكور","المفروشات والفوط","الأجهزة الكهربائية","النظافة والمنظفات والفرش","العناية والتجميل والإكسسوارات","اللانجيري وملابس النوم والبيت","ملابس الخروج والأحذية والشنط","الخزين والتوابل","أخرى"],cols:["المخطط","اتصرف"],rem:1},
+cmp:{id:"cmp",ty:"s",t:"قارني قبل ما تدفعي",rows:12,cols:["الصنف","محل ١","محل ٢","محل ٣","قراري"]},
+siz:{id:"siz",ty:"s",t:"المقاسات والأرقام المهمة",labels:["شباك / بلكونة الصالون","شباك غرفة النوم","شباك المطبخ والحمام","سرير النوم (للمرتبة)","مكان الثلاجة","مكان الغسالة","مكان البوتاجاز","سجاد / كليم (الصالة والغرف)","باب الشقة وعرض السلم (للأثاث والأجهزة)","صنايعي / محل ثقة (الرقم)"],cols:["الطول × العرض"]},
+del:{id:"del",ty:"s",t:"مواعيد تسليم الأجهزة والعفش",rows:8,cols:["الصنف","المحل","الموعد","✓ تم"]},
+gif:{id:"gif",ty:"s",t:"هدايا جاتلي.. ومحتاجة أقول شكراً",rows:8,cols:["مين؟","الهدية","✓ قلت شكراً"]}
+};
+var FULL=[SH.road,SH.week,SH.bud].concat(LISTS,[SH.cmp,SH.siz,SH.del,SH.gif]);
+var MODE="full",S={};
+try{S=JSON.parse(localStorage.getItem("gz3")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("gz3",JSON.stringify(S))}catch(e){}}
+function g(k){return S[k]||{}}
+function ar(n){return n.toLocaleString("ar-EG")}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function secs(){return MODE=="demo"?LISTS.slice(0,3):FULL}
+var $=function(i){return document.getElementById(i)};
+
+/* characters */
+var CH=[["ليلى","#3b2a2a","#e8557f","#ffe3d3",["يلا نبدأ بالنجوم ★","شاطرة يا عروسة!"]],["نور","#7a3b1d","#8e2a4f","#fbd9c4",["كده البيت بيتجهز!","كملي كملي ✨"]],["سلمى","#1e1e2e","#5b8def","#ffe0cf",["حاجة حاجة هنخلص","فكري في الراحة الأول"]],["ياسمين","#a0522d","#f4a52a","#f5cdb4",["قارني الأسعار قبل ما تدفعي","برافو عليكي!"]],["منة","#4a1f3a","#2f8f5b","#ffd9c7",["الأساسي الأول والكماليات بعدين","فرحتك قربت 💖"]]];
+function face(c){return '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="35" r="21" fill="'+c[3]+'"/><path d="M10 35C8 12 56 10 54 35c-4-12-12-14-22-14S14 23 10 35z" fill="'+c[1]+'"/><path d="M10 35c0 12 3 18 6 20-2-8-2-14 0-20zM54 35c0 12-3 18-6 20 2-8 2-14 0-20z" fill="'+c[1]+'"/><circle cx="24" cy="37" r="2.5" fill="#3b1a28"/><circle cx="40" cy="37" r="2.5" fill="#3b1a28"/><circle cx="19" cy="43" r="4" fill="#f7a6b8" opacity=".7"/><circle cx="45" cy="43" r="4" fill="#f7a6b8" opacity=".7"/><path d="M27 45q5 5 10 0" stroke="#8e2a4f" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M44 14l7-5 1 9zM44 14l-5-6-3 8z" fill="'+c[2]+'"/></svg>'}
+var sayT;
+function say(i,m){var c=CH[i],b=$("crew").children[i];var s=$("say");s.textContent=c[0]+": "+(m||c[4][Math.floor(Math.random()*c[4].length)]);s.classList.add("on");clearTimeout(sayT);sayT=setTimeout(function(){s.classList.remove("on")},2600);b.classList.remove("jp");void b.offsetWidth;b.classList.add("jp")}
+function sticker(x,y){var e=["🎀","✨","💖","🌸","⭐"][Math.floor(Math.random()*5)],d=document.createElement("div");d.className="st";d.textContent=e;d.style.left=(x||innerWidth/2)+"px";d.style.top=(y||innerHeight/2)+"px";document.body.appendChild(d);setTimeout(function(){d.remove()},1000)}
+
+/* render */
+function render(){
+var h="",tot=0,cnt=0,sum=0,ch="";
+var op=[].map.call(document.querySelectorAll("details.sec"),function(d){return d.open});
+secs().forEach(function(s,a){
+var inner="",tag="";
+if(s.ty=="l"){var dn=0;
+s.i.forEach(function(it,b){var k=s.id+"_"+b,st=g(k),q=st.q||1,p=st.p||"";tot++;if(st.c){dn++;cnt++;sum+=q*(+p||0)}
+inner+='<div class="item"><input type="checkbox" data-k="'+k+'" '+(st.c?"checked":"")+' aria-label="'+esc(it[0])+'"><div class="nm'+(st.c?" done":"")+'">'+esc(it[0])+(it[1]?'<em title="أساسي">★</em>':'')+'</div><div class="ctl"><div class="q"><button data-k="'+k+'" data-d="1" aria-label="زيادة">+</button><span>'+ar(q)+'</span><button data-k="'+k+'" data-d="-1" aria-label="نقص">−</button></div><input class="p" type="number" inputmode="numeric" min="0" placeholder="السعر" data-k="'+k+'" data-p="1" value="'+esc(p)+'"></div></div>'});
+inner+='<textarea class="nt" data-n="'+s.id+'" placeholder="✎ ملاحظاتي">'+esc(S["n_"+s.id]||"")+'</textarea>';
+tag=ar(dn)+" / "+ar(s.i.length);ch+='<a href="#" data-j="'+a+'" class="'+(dn==s.i.length?"d":"")+'">'+(a+1<10?"":"")+esc(s.t.split(" ")[0])+'</a>'
+}else{inner=sheet(s,a);ch+='<a href="#" data-j="'+a+'">'+esc(s.t.split(" ")[0])+'</a>'}
+h+='<details class="sec" id="s'+a+'"><summary><i class="n">'+(s.ty=="l"?ar(LISTS.indexOf(s)+1):"+")+'</i>'+esc(s.t)+(s.ty=="l"&&dn==s.i.length?" 🎀":"")+'<span>'+tag+'</span></summary>'+inner+'</details>'});
+$("app").innerHTML=h;$("chips").innerHTML=ch;
+[].forEach.call(document.querySelectorAll("details.sec"),function(d,i){if(op[i]!==undefined)d.open=op[i]});
+$("cnt").textContent=ar(cnt);$("tot").textContent=ar(tot);$("sum").textContent=ar(sum);
+var pc=tot?cnt/tot:0;$("pg").style.width=pc*100+"%";
+$("bub").textContent=pc==0?"أهلاً بيكي يا عروسة! ابدئي بالنجوم ★ في كل قسم.":pc<.25?"بداية حلوة، كملي!":pc<.5?"عظيم، قربتي على الربع!":pc<.75?"نص جهازك جاهز تقريباً!":pc<1?"باقي القليل، شاطرة!":"مبروك! جهازك كله جاهز 🎉";
+$("lock").hidden=MODE!="demo";$("fin").hidden=MODE=="demo";
+$("bd").textContent=MODE=="demo"?"نسخة تجريبية مجانية":"النسخة الكاملة";
+}
+function sheet(s,a){
+var n=s.labels?s.labels.length:s.rows,nc=s.cols.length,tpl=(s.labels?"1.4fr ":"")+s.cols.map(function(c){return c[0]=="✓"?"54px":"1fr"}).join(" ")+(s.rem?" 1fr":"");
+var o='<div class="g">';
+(s.top||[]).forEach(function(t,i){o+='<div class="gr" style="grid-template-columns:1.4fr 1fr"><span class="lb">'+t+'</span><input type="number" inputmode="numeric" data-sk="'+s.id+"_t"+i+'" value="'+esc(S["s_"+s.id+"_t"+i]||"")+'"></div>'});
+o+='<div class="gr gh" style="grid-template-columns:'+tpl+'">'+(s.labels?"<span></span>":"")+s.cols.map(function(c){return "<span>"+c+"</span>"}).join("")+(s.rem?"<span>الباقي</span>":"")+'</div>';
+var tp=0,ts=0;
+for(var r=0;r<n;r++){o+='<div class="gr" style="grid-template-columns:'+tpl+'">'+(s.labels?'<span class="lb">'+s.labels[r]+'</span>':'');
+s.cols.forEach(function(c,ci){var k=s.id+"_"+r+"_"+ci,v=S["s_"+k];
+if(c[0]=="✓")o+='<input type="checkbox" data-sk="'+k+'" '+(v?"checked":"")+' aria-label="'+c+'">';
+else o+='<input '+(s.rem?'type="number" inputmode="numeric"':'type="text"')+' data-sk="'+k+'" value="'+esc(v||"")+'" aria-label="'+c+'">'});
+if(s.rem){var p=+S["s_"+s.id+"_"+r+"_0"]||0,sp=+S["s_"+s.id+"_"+r+"_1"]||0;tp+=p;ts+=sp;o+='<span class="gh">'+ar(p-sp)+'</span>'}
+o+='</div>'}
+if(s.rem)o+='<div class="tot">المجموع: مخطط '+ar(tp)+' | اتصرف '+ar(ts)+' | الباقي '+ar(tp-ts)+'</div>';
+o+='</div>';return o}
+
+var app=$("app");
+app.addEventListener("change",function(e){var t=e.target;
+if(t.dataset.sk){S["s_"+t.dataset.sk]=t.type=="checkbox"?t.checked:t.value;save();render();return}
+var k=t.dataset.k;if(!k)return;
+if(t.type=="checkbox"){S[k]=Object.assign({},S[k],{c:t.checked});if(t.checked){var r=t.getBoundingClientRect();sticker(r.left,r.top);say(Math.floor(Math.random()*5))}}
+else S[k]=Object.assign({},S[k],{p:t.value});
+save();render()});
+app.addEventListener("input",function(e){var t=e.target;if(t.dataset.n){S["n_"+t.dataset.n]=t.value;save()}else if(t.dataset.sk&&t.type!="checkbox"&&!/number/.test(t.type)){S["s_"+t.dataset.sk]=t.value;save()}});
+app.addEventListener("click",function(e){var b=e.target.closest("button[data-d]");if(!b)return;
+var k=b.dataset.k,q=(g(k).q||1)+(+b.dataset.d);if(q<1)q=1;S[k]=Object.assign({},S[k],{q:q});save();render()});
+$("chips").addEventListener("click",function(e){var a=e.target.closest("a[data-j]");if(!a)return;e.preventDefault();var d=$("s"+a.dataset.j);d.open=true;d.scrollIntoView({behavior:"smooth",block:"start"})});
+$("crew").innerHTML=CH.map(function(c,i){return '<button data-c="'+i+'" aria-label="'+c[0]+'">'+face(c)+'<span>'+c[0]+'</span></button>'}).join("");
+$("crew").addEventListener("click",function(e){var b=e.target.closest("button[data-c]");if(b)say(+b.dataset.c)});
+["nm","dt"].forEach(function(i){$(i).value=S["me_"+i]||"";$(i).addEventListener("input",function(){S["me_"+i]=$(i).value;save()})});
+$("order").href="https://wa.me/"+WA+"?text="+encodeURIComponent("أهلاً، جربت النسخة التجريبية من دليل العروسة الذكي وعايزة النسخة الكاملة");
+
+var rt;$("reset").onclick=function(){var b=$("reset");if(!b.dataset.s){b.dataset.s=1;b.textContent="متأكدة؟ دوسي تاني للمسح";rt=setTimeout(function(){delete b.dataset.s;b.textContent="مسح وبداية من جديد"},4000);return}clearTimeout(rt);delete b.dataset.s;b.textContent="مسح وبداية من جديد";var c=S.code;S={};if(c)S.code=c;save();["nm","dt"].forEach(function(i){$(i).value=""});render()};
+/* PDF */
+function rowPdf(s){var o='';
+if(s.ty=="l"){o+='<div class="c2">';s.i.forEach(function(it,b){var st=g(s.id+"_"+b);o+='<div class="r">'+(st.c?"✅":"☐")+" "+esc(it[0])+(it[1]?" ★":"")+(st.c?' <b>×'+(st.q||1)+(st.p?" | "+esc(st.p)+" ج":"")+'</b>':"")+'</div>'});o+='</div>';if(S["n_"+s.id])o+='<p><b>ملاحظاتي:</b> '+esc(S["n_"+s.id])+'</p>';return o}
+var n=s.labels?s.labels.length:s.rows;
+(s.top||[]).forEach(function(t,i){o+='<p>'+t+': <b>'+esc(S["s_"+s.id+"_t"+i]||"..........")+'</b></p>'});
+o+='<table class="tb"><tr>'+(s.labels?"<th></th>":"")+s.cols.map(function(c){return "<th>"+c+"</th>"}).join("")+(s.rem?"<th>الباقي</th>":"")+'</tr>';
+for(var r=0;r<n;r++){o+='<tr>'+(s.labels?'<td style="text-align:right">'+s.labels[r]+'</td>':'');
+s.cols.forEach(function(c,ci){var v=S["s_"+s.id+"_"+r+"_"+ci];o+='<td>'+(c[0]=="✓"?(v?"✅":"☐"):esc(v||""))+'</td>'});
+if(s.rem)o+='<td>'+((+S["s_"+s.id+"_"+r+"_0"]||0)-(+S["s_"+s.id+"_"+r+"_1"]||0))+'</td>';o+='</tr>'}
+return o+'</table>'}
+$("pdf").onclick=async function(){
+var pe=$("pe"),btn=$("pdf");pe.textContent="";
+if(!window.html2canvas||!window.jspdf){pe.textContent="تعذر تحميل أداة الـ PDF، تأكدي من النت وجربي تاني.";return}
+var d=null;try{d=await window.claude.use("downloads")}catch(e){}
+if(!d){pe.textContent="التحميل مش متاح من المتصفح ده. افتحي اللينك من كروم أو سفاري وجربي تاني.";return}
+btn.disabled=true;var root=$("pdfroot"),pdf=new window.jspdf.jsPDF({unit:"mm",format:"a4"});
+try{
+var pages=[{h:'<h2>دليل العروسة الذكي</h2><p style="font-size:20px">اسم العروسة القمر: <b>'+esc(S.me_nm||"..............")+'</b></p><p style="font-size:20px">تاريخ الفرح إن شاء الله: <b>'+esc(S.me_dt||"..............")+'</b></p><small>جهازك كله في كتاب واحد.. خطوة بخطوة</small>'}];
+FULL.forEach(function(s,i){pages.push({h:'<h2>'+esc(s.t)+'</h2>'+rowPdf(s)})});pages.push({h:'<h2 style="text-align:center">❀ ألف مبروك يا أحلى عروسة ❀</h2><p style="text-align:center;font-size:18px">ربنا يجعل بيتك مليان حب وهنا وراحة بال.<br>وصلتي لآخر صفحة.. يعني قطعتي مشوار كبير بذكاء.</p><p style="text-align:center;font-size:18px">خدي نفس عميق، وافتكري: البيت بيتبني بالحب مش بعدد المصافي</p><p style="text-align:center;color:#8a6674;font-size:12px">© النسخة دي لاستخدام مشتريها فقط، ويمنع إعادة بيعها أو مشاركتها.</p>'});
+for(var i=0;i<pages.length;i++){
+btn.textContent="جاري التجهيز "+ar(i+1)+" من "+ar(pages.length);
+root.innerHTML='<div class="pp">'+pages[i].h+'<p class="note" style="text-align:center;color:#8a6674;font-size:11px;margin-top:14px">دليل العروسة الذكي • '+ar(i+1)+'</p></div>';
+var cv=await html2canvas(root.firstChild,{scale:1.5,backgroundColor:"#ffffff"});
+var w=210,ht=cv.height/cv.width*w;if(ht>297){w=w*297/ht;ht=297}
+if(i)pdf.addPage();pdf.addImage(cv.toDataURL("image/jpeg",.85),"JPEG",(210-w)/2,0,w,ht)}
+await d.save({filename:"my-bride-guide.pdf",data:pdf.output("blob")});
+pe.textContent="تم! شوفي ملف الـ PDF في تحميلات موبايلك."}
+catch(e){pe.textContent=(e&&e.code=="declined")?"لغيتي التحميل.":"حصلت مشكلة في التحميل، جربي تاني."}
+btn.disabled=false;btn.textContent="حمّلي نسختي PDF";root.innerHTML=""};
+
+/* access gate */
+function dev(){try{var d=localStorage.getItem("gzdev");if(!d){d=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("gzdev",d)}return d}catch(e){return null}}
+function open(){$("gateBox").hidden=true;$("appBox").hidden=false;render()}
+async function verify(code){
+var db=null;try{db=await Promise.race([window.claude.use("db"),new Promise(function(r){setTimeout(function(){r(null)},8000)})])}catch(e){}
+if(!db)return"ok";
+try{var ref=db.doc("codes/"+code),sn=await ref.get();
+if(!sn.exists)return"الكود غير صحيح، راجعيه.";
+var d=sn.data()||{},me=dev();if(!me)return"ok";
+if(!d.dev){await ref.update({dev:me});return"ok"}
+return d.dev==me?"ok":"الكود ده اتفعّل على جهاز تاني. كلمي صاحبة الدليل."}catch(e){return"ok"}}
+async function enter(code){
+code=(code||"").toUpperCase().replace(/[^A-Z0-9]/g,"");
+if(code.length<5){$("err").textContent="اكتبي الكود كامل";return}
+$("err").textContent="جاري التأكد...";var r=await verify(code);
+if(r=="ok"){S.code=code;save();MODE="full";open()}else{$("gateBox").hidden=false;$("appBox").hidden=true;$("err").textContent=r}}
+$("go").onclick=function(){enter($("codeIn").value)};
+$("codeIn").addEventListener("keydown",function(e){if(e.key=="Enter")enter($("codeIn").value)});
+function route(){var h=location.hash.slice(1);
+if(h=="demo"){MODE="demo";open();return}
+if(/^[A-Za-z0-9]{5,8}$/.test(h)){enter(h);$("gateBox").hidden=false;return}
+if(S.code){enter(S.code);return}
+MODE="full";$("appBox").hidden=true;$("gateBox").hidden=false}
+window.addEventListener("hashchange",route);
+route();
+</script>
+</body>
+</html>
